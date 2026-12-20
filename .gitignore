@@ -1,0 +1,9 @@
+# Eigene Daten
+vorlagen.json
+einstellungen.json
+logos/*
+!logos/.gitkeep
+
+# Zwischendateien
+__pycache__/
+*.tmp

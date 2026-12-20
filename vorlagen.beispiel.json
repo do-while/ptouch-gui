@@ -1,0 +1,36 @@
+{
+    "Netzwerkschrank": {
+        "text": "Netzwerkschrank\nSwitch 1, Port 1–8",
+        "schrift": "DejaVu Sans",
+        "fett": false,
+        "automatik": true,
+        "groesse": 32,
+        "band": "18 mm",
+        "anzahl": 1,
+        "marke": false,
+        "kette": false,
+        "rand": 2,
+        "logos": {
+            "links": "ptouch-gui.svg",
+            "rechts": ""
+        },
+        "abstand": 2
+    },
+    "Geraet mit IP": {
+        "text": "Drucker Buero\nIP: 192.0.2.10",
+        "schrift": "DejaVu Sans",
+        "fett": true,
+        "automatik": true,
+        "groesse": 32,
+        "band": "12 mm",
+        "anzahl": 2,
+        "marke": true,
+        "kette": false,
+        "rand": 0,
+        "logos": {
+            "links": "",
+            "rechts": ""
+        },
+        "abstand": 2
+    }
+}

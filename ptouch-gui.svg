@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <!-- Druckergehäuse -->
+  <rect x="14" y="14" width="78" height="100" rx="16" fill="#3d3846"/>
+  <rect x="26" y="26" width="54" height="34" rx="8" fill="#5e5c64"/>
+  <circle cx="34" cy="96" r="6" fill="#33d17a"/>
+  <!-- Etikettenband -->
+  <rect x="38" y="66" width="82" height="34" rx="3" fill="#ffffff" stroke="#e66100" stroke-width="4"/>
+  <rect x="48" y="75" width="52" height="6" rx="2" fill="#241f31"/>
+  <rect x="48" y="86" width="36" height="6" rx="2" fill="#241f31"/>
+</svg>
