@@ -56,7 +56,7 @@ von `ptouch-print`.
 ## Installation
 
 ```bash
-git clone <URL dieses Repositorys> ptouch-gui
+git clone https://github.com/do-while/ptouch-gui.git
 cd ptouch-gui
 ./installieren.sh
 ```
